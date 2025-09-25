@@ -1,5 +1,5 @@
 import { ProductCard } from "@/components/ProductCard";
-import { Product } from "@/types";
+import { Product } from "./types";
 
 const featuredProducts: Product[] = [
   { 

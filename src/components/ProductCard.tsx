@@ -1,4 +1,4 @@
-import { Product } from "@/types";
+import { Product } from ".types";
 import Link from "next/link";
 import { Button } from "./Button";
 

@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { CartItem, Product } from "@/types";
+import { CartItem, Product } from "../types";
 import { Button } from "@/components/Button";
 
 const sampleProduct: Product = {
